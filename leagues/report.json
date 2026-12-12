@@ -1,0 +1,406 @@
+{
+ "requests": 344,
+ "leagues": {
+  "Saudi-Arabian Pro League": {
+   "id": "4668",
+   "next": {
+    "count": 1,
+    "capped": false,
+    "range": [
+     "2026-12-12",
+     "2026-12-12"
+    ]
+   },
+   "past": {
+    "count": 1,
+    "capped": false,
+    "range": [
+     "2026-12-11",
+     "2026-12-11"
+    ]
+   },
+   "eventsday": {
+    "games by id": 20,
+    "games by name": 0,
+    "last form": "id"
+   },
+   "events": 17
+  },
+  "Saudi First Division League": {
+   "id": "5627",
+   "next": {
+    "count": 1,
+    "capped": false,
+    "range": [
+     "2026-12-14",
+     "2026-12-14"
+    ]
+   },
+   "past": {
+    "count": 1,
+    "capped": false,
+    "range": [
+     "2026-12-11",
+     "2026-12-11"
+    ]
+   },
+   "eventsday": {
+    "games by id": 19,
+    "games by name": 0,
+    "last form": "id"
+   },
+   "events": 19
+  },
+  "English Premier League": {
+   "id": "4328",
+   "next": {
+    "count": 1,
+    "capped": false,
+    "range": [
+     "2026-12-12",
+     "2026-12-12"
+    ]
+   },
+   "past": {
+    "count": 1,
+    "capped": false,
+    "range": [
+     "2026-12-06",
+     "2026-12-06"
+    ]
+   },
+   "eventsday": {
+    "games by id": 20,
+    "games by name": 0,
+    "last form": "id"
+   },
+   "events": 17
+  },
+  "Spanish La Liga": {
+   "id": "4335",
+   "next": {
+    "count": 1,
+    "capped": false,
+    "range": [
+     "2026-12-12",
+     "2026-12-12"
+    ]
+   },
+   "past": {
+    "count": 1,
+    "capped": false,
+    "range": [
+     "2026-12-11",
+     "2026-12-11"
+    ]
+   },
+   "eventsday": {
+    "games by id": 15,
+    "games by name": 0,
+    "last form": "id"
+   },
+   "events": 15
+  },
+  "Italian Serie A": {
+   "id": "4332",
+   "next": {
+    "count": 1,
+    "capped": false,
+    "range": [
+     "2026-12-12",
+     "2026-12-12"
+    ]
+   },
+   "past": {
+    "count": 1,
+    "capped": false,
+    "range": [
+     "2026-12-11",
+     "2026-12-11"
+    ]
+   },
+   "eventsday": {
+    "games by id": 17,
+    "games by name": 0,
+    "last form": "id"
+   },
+   "events": 17
+  },
+  "German Bundesliga": {
+   "id": "4331",
+   "next": {
+    "count": 1,
+    "capped": false,
+    "range": [
+     "2026-12-12",
+     "2026-12-12"
+    ]
+   },
+   "past": {
+    "count": 1,
+    "capped": false,
+    "range": [
+     "2026-12-11",
+     "2026-12-11"
+    ]
+   },
+   "eventsday": {
+    "games by id": 14,
+    "games by name": 0,
+    "last form": "id"
+   },
+   "events": 14
+  },
+  "French Ligue 1": {
+   "id": "4334",
+   "next": {
+    "count": 1,
+    "capped": false,
+    "range": [
+     "2026-12-12",
+     "2026-12-12"
+    ]
+   },
+   "past": {
+    "count": 1,
+    "capped": false,
+    "range": [
+     "2026-12-11",
+     "2026-12-11"
+    ]
+   },
+   "eventsday": {
+    "games by id": 7,
+    "games by name": 0,
+    "last form": "id"
+   },
+   "events": 7
+  },
+  "Portuguese Primeira Liga": {
+   "id": "4344",
+   "next": {
+    "count": 1,
+    "capped": false,
+    "range": [
+     "2026-12-12",
+     "2026-12-12"
+    ]
+   },
+   "past": {
+    "count": 1,
+    "capped": false,
+    "range": [
+     "2026-12-11",
+     "2026-12-11"
+    ]
+   },
+   "eventsday": {
+    "games by id": 14,
+    "games by name": 0,
+    "last form": "id"
+   },
+   "events": 11
+  },
+  "Dutch Eredivisie": {
+   "id": "4337",
+   "next": {
+    "count": 1,
+    "capped": false,
+    "range": [
+     "2026-12-12",
+     "2026-12-12"
+    ]
+   },
+   "past": {
+    "count": 1,
+    "capped": false,
+    "range": [
+     "2026-12-06",
+     "2026-12-06"
+    ]
+   },
+   "eventsday": {
+    "games by id": 13,
+    "games by name": 0,
+    "last form": "id"
+   },
+   "events": 13
+  },
+  "Turkish Super Lig": {
+   "id": "4339",
+   "next": {
+    "count": 1,
+    "capped": false,
+    "range": [
+     "2026-12-12",
+     "2026-12-12"
+    ]
+   },
+   "past": {
+    "count": 1,
+    "capped": false,
+    "range": [
+     "2026-12-11",
+     "2026-12-11"
+    ]
+   },
+   "eventsday": {
+    "games by id": 17,
+    "games by name": 0,
+    "last form": "id"
+   },
+   "events": 17
+  },
+  "Egyptian Premier League": {
+   "id": "4829",
+   "next": {
+    "count": 1,
+    "capped": false,
+    "range": [
+     "2026-12-14",
+     "2026-12-14"
+    ]
+   },
+   "past": {
+    "count": 1,
+    "capped": false,
+    "range": [
+     "2026-12-10",
+     "2026-12-10"
+    ]
+   },
+   "eventsday": {
+    "games by id": 24,
+    "games by name": 0,
+    "last form": "id"
+   },
+   "events": 18
+  },
+  "UAE Pro League": {
+   "id": "4678",
+   "next": {
+    "count": 1,
+    "capped": false,
+    "range": [
+     "2026-12-12",
+     "2026-12-12"
+    ]
+   },
+   "past": {
+    "count": 1,
+    "capped": false,
+    "range": [
+     "2026-12-05",
+     "2026-12-05"
+    ]
+   },
+   "eventsday": {
+    "games by id": 13,
+    "games by name": 0,
+    "last form": "id"
+   },
+   "events": 13
+  },
+  "Qatar Stars League": {
+   "id": "4663",
+   "next": {
+    "count": 1,
+    "capped": false,
+    "range": [
+     "2027-01-07",
+     "2027-01-07"
+    ]
+   },
+   "past": {
+    "count": 1,
+    "capped": false,
+    "range": [
+     "2026-12-05",
+     "2026-12-05"
+    ]
+   },
+   "eventsday": {
+    "games by id": 0,
+    "games by name": 0,
+    "last form": "id"
+   },
+   "events": 0
+  },
+  "American Major League Soccer": {
+   "id": "4346",
+   "next": {
+    "count": 1,
+    "capped": false,
+    "range": [
+     "2026-12-12",
+     "2026-12-12"
+    ]
+   },
+   "past": {
+    "count": 1,
+    "capped": false,
+    "range": [
+     "2026-12-06",
+     "2026-12-06"
+    ]
+   },
+   "eventsday": {
+    "games by id": 2,
+    "games by name": 0,
+    "last form": "id"
+   },
+   "events": 2
+  },
+  "NBA": {
+   "id": "4387",
+   "next": {
+    "count": 1,
+    "capped": false,
+    "range": [
+     "2026-12-12",
+     "2026-12-12"
+    ]
+   },
+   "past": {
+    "count": 1,
+    "capped": false,
+    "range": [
+     "2026-12-11",
+     "2026-12-11"
+    ]
+   },
+   "eventsday": {
+    "games by id": 47,
+    "games by name": 0,
+    "last form": "id"
+   },
+   "events": 48
+  },
+  "NFL": {
+   "id": "4391",
+   "next": {
+    "count": 1,
+    "capped": false,
+    "range": [
+     "2026-12-13",
+     "2026-12-13"
+    ]
+   },
+   "past": {
+    "count": 1,
+    "capped": false,
+    "range": [
+     "2026-12-11",
+     "2026-12-11"
+    ]
+   },
+   "eventsday": {
+    "games by id": 20,
+    "games by name": 0,
+    "last form": "id"
+   },
+   "events": 17
+  }
+ },
+ "problems": []
+}
